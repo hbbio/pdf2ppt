@@ -2,6 +2,8 @@
 
 Convert a PDF into a PowerPoint (.pptx) by rendering each page to a PNG and placing one image per slide.
 
+Some people keep asking for Powerpoints, but Powerpoint renders a lot of things (fonts, etc.) so poorly it breaks.
+
 ## Features
 - One slide per page; slide size is derived from page 1
 - Handles rotated pages correctly
